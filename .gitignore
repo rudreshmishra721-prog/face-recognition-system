@@ -1,0 +1,4 @@
+dataset/
+trainer.yml
+__pycache__/
+*.pyc
