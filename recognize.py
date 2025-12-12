@@ -5,11 +5,11 @@ import statistics
 import time
 
 # ---------- TUNABLE PARAMETERS ----------
-THRESHOLD = 42           # match average must be < 42 to accept
-REQUIRED_CONSISTENT = 6  # require 6 frames of stable good-match (window size)
-STDDEV_LIMIT = 1.5       # confidence stddev must be <= 1.5 (stable)
-WINDOW_SIZE = 6          # rolling window (must be >= REQUIRED_CONSISTENT)
-MIN_FACE_AREA = 5000     # ignore tiny/far faces
+THRESHOLD = 42           
+REQUIRED_CONSISTENT = 6  
+STDDEV_LIMIT = 1.5       
+WINDOW_SIZE = 6          
+MIN_FACE_AREA = 5000     
 # ----------------------------------------
 
 
